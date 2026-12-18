@@ -1,0 +1,10 @@
+{
+  "model": "qwen1.5-0.5b-chat",
+  "messages": [
+    {
+      "role": "user",
+      "content": "What is artificial intelligence?"
+    }
+  ],
+  "temperature": 0.2
+}
